@@ -1,0 +1,20 @@
+{
+  "name": "pyfacer",
+  "package": "pyfacer",
+  "version": "1.0.0",
+  "title": "مكتبة pyfacer للغة APL",
+  "description": "مكتبة facer للغة APL. كلمات عربية للغة APL تلف حزمة facer.",
+  "entry": "pyfacer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfacer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfacer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfacer"
+}
